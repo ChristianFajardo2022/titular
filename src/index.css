@@ -1,0 +1,55 @@
+@import "tailwindcss";
+
+@font-face {
+  font-family: 'MetaSerifPro-Bold';
+  src: url('/fonts/MetaSerifPro-Bold.ttf') format('truetype');
+  font-weight: bold;
+  font-style: normal;
+}
+@font-face {
+  font-family: 'helvetica-light';
+  src: url('/fonts/helvetica-light.ttf') format('truetype');
+  font-weight: normal;
+  font-style: normal;
+}
+
+.Helvetica-Light {
+  font-family: 'helvetica-light', sans-serif;
+}
+
+.MetaSerifPro-Bold {
+  font-family: 'MetaSerifPro-Bold', serif;
+}
+
+body {
+  @apply bg-[#f7f7f7] text-gray-900;
+  -webkit-tap-highlight-color: transparent;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  overflow-x: hidden;
+}
+
+/* Smooth scrolling */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Better touch targets on mobile */
+@media (max-width: 640px) {
+  button, a {
+    min-height: 44px;
+    min-width: 44px;
+  }
+  
+  /* Los iconos ya tienen buen tamaño de tap target por su contenedor */
+}
+
+/* Hide scrollbars on slider but allow scroll */
+.hide-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+.hide-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
